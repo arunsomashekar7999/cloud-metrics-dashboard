@@ -1,0 +1,8 @@
+# Core — no external dependencies (Python stdlib only)
+# Python 3.8+ required
+
+# Optional: uncomment to connect real cloud sources
+# boto3>=1.34.0                  # AWS CloudWatch integration
+# azure-monitor-query>=1.2.0     # Azure Monitor integration
+# azure-identity>=1.15.0         # Azure authentication
+# oci>=2.119.0                   # Oracle Cloud Infrastructure
